@@ -3,6 +3,7 @@ Books lists:
 - [Foster School of Business: Entrepreneur reading list](http://depts.washington.edu/foster/entrepreneur-reading-list/)
 - [Focus School of Business: Macroeconomic Trends](http://foster.uw.edu/research-brief/foster-faculty-recommend-favorite-books-on-macroeconomic-trends/)
 - [Bill Gates Best Books 2015](https://www.gatesnotes.com/About-Bill-Gates/Best-Books-2015)
+- [12 books recommended by Jeff Bezos] (https://medium.com/@Autotelic/the-12-books-jeff-bezos-wants-you-to-read-8bd6b22fc2e0#.7mov8tjmd)
 
 Infographics:
  - [The Product Manager’s Manifesto — Infographic](https://medium.com/medha-ghatikesh/the-product-manager-s-manifesto-infographic-633527b2567e#.nzj222uha) 
