@@ -1,4 +1,6 @@
 Backlog:
+* [_Fooled by Randomness: The Hidden Role of Chance in Life and in the Markets_](http://www.amazon.com/Fooled-Randomness-Hidden-Markets-Incerto/dp/0812975219/ref=sr_1_1?s=books&ie=UTF8&qid=1459089055&sr=1-1&keywords=Fooled+by+Randomness) by Nassim Nicholas Taleb 
+* [_The Black Swan: The Impact of the Highly Improbable_](http://www.amazon.com/Black-Swan-Improbable-Robustness-Fragility/dp/081297381X/ref=sr_1_1?s=books&ie=UTF8&qid=1459088989&sr=1-1&keywords=The+Black+Swan) by Nassim Nicholas Taleb
 * [_Mindset: The New Psychology of Success_](http://www.amazon.com/s/ref=nb_sb_noss?url=search-alias%3Dstripbooks&field-keywords=%E2%80%9CMINDSET%E2%80%9D+by+Carol+Dweck) by Carol Dweck
 * [_Antifragile: Things That Gain from Disorder_](http://www.amazon.com/Antifragile-Things-That-Disorder-Incerto/dp/0812979680/ref=sr_1_1?s=books&ie=UTF8&qid=1459088867&sr=1-1&keywords=%E2%80%9CANTIFRAGILE%E2%80%9D+by+Nassim+Taleb) by Nassim Taleb
 * [_Zero To One_](http://www.amazon.com/Zero-One-Notes-Startups-Future/dp/0804139296/ref=sr_1_1?s=books&ie=UTF8&qid=1459088799&sr=1-1&keywords=zero+to+one) by Peter Thiel
