@@ -1,4 +1,7 @@
 Backlog:
+* [_Mindset: The New Psychology of Success](http://www.amazon.com/s/ref=nb_sb_noss?url=search-alias%3Dstripbooks&field-keywords=%E2%80%9CMINDSET%E2%80%9D+by+Carol+Dweck) by Carol Dweck
+* [_Antifragile: Things That Gain from Disorder_](http://www.amazon.com/Antifragile-Things-That-Disorder-Incerto/dp/0812979680/ref=sr_1_1?s=books&ie=UTF8&qid=1459088867&sr=1-1&keywords=%E2%80%9CANTIFRAGILE%E2%80%9D+by+Nassim+Taleb) by Nassim Taleb
+* [_Zero To One_](http://www.amazon.com/Zero-One-Notes-Startups-Future/dp/0804139296/ref=sr_1_1?s=books&ie=UTF8&qid=1459088799&sr=1-1&keywords=zero+to+one) by Peter Thiel
 * [_Born Standing Up: A Comic's Life_](http://www.amazon.com/Born-Standing-Up-Comics-Life/dp/1416553657/ref=sr_1_1?s=books&ie=UTF8&qid=1459088691&sr=1-1&keywords=%E2%80%9CBORN+STANDING+UP%E2%80%9D+by+Steve+Martin) by Steve Martin
 * [_Man's Search for Meaning_](http://www.amazon.com/Mans-Search-Meaning-Viktor-Frankl/dp/080701429X/ref=sr_1_1?s=books&ie=UTF8&qid=1459088632&sr=1-1&keywords=%E2%80%9CMAN%E2%80%99S+SEARCH+FOR+MEANING%E2%80%9D+by+Victor+Frankl) by Viktor E. Frankl
 * [_Where Good Ideas Come From_](http://www.amazon.com/Where-Good-Ideas-Steven-Johnson/dp/1594485380/ref=sr_1_1?s=books&ie=UTF8&qid=1459088577&sr=1-1&keywords=%E2%80%9CWHERE+GOOD+IDEAS+COME+FROM%E2%80%9D+by+Steven+Johnson) by Steven Johnson
