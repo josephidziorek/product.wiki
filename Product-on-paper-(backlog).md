@@ -1,4 +1,7 @@
 Backlog:
+* [_Social Physics: How Good Ideas Spread-The Lessons from a New Science_](http://www.amazon.com/Social-Physics-Spread--Lessons-Science/dp/1594205655/ref=sr_1_1?ie=UTF8&qid=1459109982&sr=8-1&keywords=Social+Physics%3A+How+Good+Ideas+Spread%2C+The+Lessons+from+a+New+Science) by Alex Pentland
+* [_The Ultimate Hitchhiker's Guide to the Galaxy_](http://www.amazon.com/Ultimate-Hitchhikers-Guide-Galaxy/dp/0345453743/ref=sr_1_2?s=books&ie=UTF8&qid=1459110062&sr=1-2&keywords=hitchhikers+guide+to+the+galaxy) by Douglas Adams 
+* [_Misbehaving: The Making of Behavioral Economics_](http://www.amazon.com/Misbehaving-Behavioral-Economics-Richard-Thaler/dp/0393080943/ref=sr_1_1?s=books&ie=UTF8&qid=1459110104&sr=1-1&keywords=Behavior+Economics) by Richard H. Thaler 
 * [_Abundance: The Future Is Better Than You Think_](http://www.amazon.com/Abundance-Future-Better-Than-Think/dp/145161683X/ref=sr_1_1?s=books&ie=UTF8&qid=1459089517&sr=1-1&keywords=Abundance) by by Peter H. Diamandis and Steven Kotler
 * [_Tomorrowland: Our Journey from Science Fiction to Science Fact_](http://www.amazon.com/Tomorrowland-Journey-Science-Fiction-Fact/dp/0544456211/ref=sr_1_1?s=books&ie=UTF8&qid=1459089463&sr=1-1&keywords=Tomorrowland%E2%80%9D+by+Steven+Kotler%E2%80%9D) by Steven Kotler
 * [_The Rational Optimist: How Prosperity Evolves_](http://www.amazon.com/Rational-Optimist-Prosperity-Evolves-P-S/dp/0061452068/ref=sr_1_1?s=books&ie=UTF8&qid=1459089413&sr=1-1&keywords=%E2%80%9CThe+Rational+Optimist%E2%80%9D+by+Matt+Ridley.) by Matt Ridley
