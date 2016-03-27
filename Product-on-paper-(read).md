@@ -1,2 +1,7 @@
 * [_Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future_](http://www.amazon.com/Elon-Musk-SpaceX-Fantastic-Future-ebook/dp/B00KVI76ZS) by Ashlee Vance
 * [_Why the Allies Won_](http://www.amazon.com/Why-Allies-Won-Richard-Overy/dp/039331619X) by Richard Overy
+* [_Lean UX: Applying Lean Principles to Improve User Experience_](http://www.amazon.com/Lean-UX-Applying-Principles-Experience/dp/1449311652/ref=sr_1_1?ie=UTF8&qid=1459109816&sr=8-1&keywords=Lean+UX+Development) by Jeff Gothelf 
+* [_Cracking the PM Interview: How to Land a Product Manager Job in Technology_](http://www.amazon.com/Cracking-PM-Interview-Product-Technology/dp/0984782818/ref=sr_1_1?ie=UTF8&qid=1459109886&sr=8-1&keywords=Cracking+the+PM+interview) by Gayle Laakmann McDowell and Jackie Bavaro
+* [_Social Physics: How Good Ideas Spread-The Lessons from a New Science_](http://www.amazon.com/Social-Physics-Spread--Lessons-Science/dp/1594205655/ref=sr_1_1?ie=UTF8&qid=1459109982&sr=8-1&keywords=Social+Physics%3A+How+Good+Ideas+Spread%2C+The+Lessons+from+a+New+Science) by Alex Pentland
+* [_The Ultimate Hitchhiker's Guide to the Galaxy_] by Douglas Adams 
+* [_Misbehaving: The Making of Behavioral Economics_](http://www.amazon.com/Misbehaving-Behavioral-Economics-Richard-Thaler/dp/0393080943/ref=sr_1_1?s=books&ie=UTF8&qid=1459110104&sr=1-1&keywords=Behavior+Economics) by Richard H. Thaler 
