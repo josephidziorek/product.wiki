@@ -1,1 +1,1 @@
-dkd
+* [_Why the Allies Won_](http://www.amazon.com/Why-Allies-Won-Richard-Overy/dp/039331619X) by Richard Overy
