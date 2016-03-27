@@ -1,4 +1,6 @@
 Backlog:
+* [_Where Good Ideas Come From_](http://www.amazon.com/Where-Good-Ideas-Steven-Johnson/dp/1594485380/ref=sr_1_1?s=books&ie=UTF8&qid=1459088577&sr=1-1&keywords=%E2%80%9CWHERE+GOOD+IDEAS+COME+FROM%E2%80%9D+by+Steven+Johnson) by Steven Johnson
+* [_Outliers_](http://www.amazon.com/Outliers-Story-Success-Malcolm-Gladwell/dp/0316017930/ref=sr_1_1?s=books&ie=UTF8&qid=1459088553&sr=1-1&keywords=%E2%80%9COUTLIERS%E2%80%9D+by+Malcolm+Gladwell) by Malcolm Gladwell
 * [_Bold: How to Go Big, Create Wealth and Impact the World_] (http://www.amazon.com/Bold-Create-Wealth-Impact-World/dp/1476709564/ref=sr_1_1?s=books&ie=UTF8&qid=1459088488&sr=1-1&keywords=%E2%80%9CBOLD%E2%80%9D+by+Peter+Diamondis+and+Steven+Kotler) by Peter Diamondis and Steven Kotler
 * [_Mastery_](http://www.amazon.com/Mastery-Robert-Greene/dp/014312417X/ref=sr_1_1?s=books&ie=UTF8&qid=1459088387&sr=1-1&keywords=%E2%80%9CMASTERY%E2%80%9D+by+Robert+Greene) by Robert Greene 
 * [_The Gathering Storm (The Second World War)_](http://www.amazon.com/The-Gathering-Storm-Second-World/dp/039541055X) by Winston S. Churchill
