@@ -1,1 +1,2 @@
+* [_Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future_](http://www.amazon.com/Elon-Musk-SpaceX-Fantastic-Future-ebook/dp/B00KVI76ZS) by Ashlee Vance
 * [_Why the Allies Won_](http://www.amazon.com/Why-Allies-Won-Richard-Overy/dp/039331619X) by Richard Overy
