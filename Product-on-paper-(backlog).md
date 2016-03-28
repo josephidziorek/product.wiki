@@ -1,4 +1,5 @@
 Backlog:
+* [_Disrupted: My Misadventure in the Start-Up Bubble_](http://www.amazon.com/Disrupted-My-Misadventure-Start-Up-Bubble/dp/0316306088/ref=sr_1_1?ie=UTF8&qid=1459125376&sr=8-1&keywords=disrupted)
 * [_Social Physics: How Good Ideas Spread-The Lessons from a New Science_](http://www.amazon.com/Social-Physics-Spread--Lessons-Science/dp/1594205655/ref=sr_1_1?ie=UTF8&qid=1459109982&sr=8-1&keywords=Social+Physics%3A+How+Good+Ideas+Spread%2C+The+Lessons+from+a+New+Science) by Alex Pentland
 * [_The Ultimate Hitchhiker's Guide to the Galaxy_](http://www.amazon.com/Ultimate-Hitchhikers-Guide-Galaxy/dp/0345453743/ref=sr_1_2?s=books&ie=UTF8&qid=1459110062&sr=1-2&keywords=hitchhikers+guide+to+the+galaxy) by Douglas Adams 
 * [_Misbehaving: The Making of Behavioral Economics_](http://www.amazon.com/Misbehaving-Behavioral-Economics-Richard-Thaler/dp/0393080943/ref=sr_1_1?s=books&ie=UTF8&qid=1459110104&sr=1-1&keywords=Behavior+Economics) by Richard H. Thaler 
