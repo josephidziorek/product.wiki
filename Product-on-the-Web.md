@@ -34,3 +34,4 @@ Books lists:
 Infographics:
  - [The Product Manager’s Manifesto — Infographic](https://medium.com/medha-ghatikesh/the-product-manager-s-manifesto-infographic-633527b2567e#.nzj222uha) 
  - [Full Product Management Infographic](https://280group.com/product-management-blog/full-product-management-infographic/#lightbox/1/)
+ - [Overview of Generations](https://twitter.com/hannalundberg/status/711943757952905216/photo/1)
