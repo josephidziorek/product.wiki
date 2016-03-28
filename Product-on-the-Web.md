@@ -1,6 +1,7 @@
 Marketing:
 - [Inbound vs. Outbound: Why is inbound marketing better than outbound marketing?]( https://vtldesign.com/inbound-marketing/inbound-marketing-vs-outbound-marketing/)
 - [4 Examples of Fantastic Inbound Marketing Web Design](http://blog.hubspot.com/insiders/4-examples-of-fantastic-inbound-marketing-web-design)
+- [5 Examples of Great Inbound Marketing](http://www.shebangdesign.com/5-examples-of-great-inbound-marketing/#.Vvh4GBIrKvM)
 
 Product Descriptions:
 - [17 Product Detail Page Best Practices](https://thegood.com/insights/product-detail-page/)
