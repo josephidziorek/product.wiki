@@ -1,5 +1,7 @@
 Backlog:
-* [_Let My People Go Surfing: The Education of a Reluctant Businessman_](http://www.amazon.com/Let-People-Surfing-Education-Businessman/dp/0143037838/ref=sr_1_1?s=books&ie=UTF8&qid=1459126888&sr=1-1&keywords=let+my+people+go+surfing) by Yvon Chouinard 
+* [_Hooked: How to Build Habit-Forming Products_](http://www.amazon.com/Hooked-How-Build-Habit-Forming-Products/dp/1591847788/ref=pd_bxgy_14_img_3?ie=UTF8&refRID=050PZS63WRRNAH4XRNVX)
+* [_Let My People Go Surfing: The Education of a Reluctant Businessman_](http://www.amazon.com/Let-People-
+Surfing-Education-Businessman/dp/0143037838/ref=sr_1_1?s=books&ie=UTF8&qid=1459126888&sr=1-1&keywords=let+my+people+go+surfing) by Yvon Chouinard 
 * [_Disrupted: My Misadventure in the Start-Up Bubble_](http://www.amazon.com/Disrupted-My-Misadventure-Start-Up-Bubble/dp/0316306088/ref=sr_1_1?ie=UTF8&qid=1459125376&sr=8-1&keywords=disrupted) by Dan Lyons
 * [_Social Physics: How Good Ideas Spread-The Lessons from a New Science_](http://www.amazon.com/Social-Physics-Spread--Lessons-Science/dp/1594205655/ref=sr_1_1?ie=UTF8&qid=1459109982&sr=8-1&keywords=Social+Physics%3A+How+Good+Ideas+Spread%2C+The+Lessons+from+a+New+Science) by Alex Pentland
 * [_The Ultimate Hitchhiker's Guide to the Galaxy_](http://www.amazon.com/Ultimate-Hitchhikers-Guide-Galaxy/dp/0345453743/ref=sr_1_2?s=books&ie=UTF8&qid=1459110062&sr=1-2&keywords=hitchhikers+guide+to+the+galaxy) by Douglas Adams 
