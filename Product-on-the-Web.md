@@ -9,8 +9,8 @@ Marketing:
 - [4 Examples of Fantastic Inbound Marketing Web Design](http://blog.hubspot.com/insiders/4-examples-of-fantastic-inbound-marketing-web-design)
 - [5 Examples of Great Inbound Marketing](http://www.shebangdesign.com/5-examples-of-great-inbound-marketing/#.Vvh4GBIrKvM)
 - [Can Marketing Save the World?](https://www.youtube.com/watch?v=a_kBLg6aaYw)
-  - "If you want to have a great brand, you need to improve people's lives."
-  - 
+ - "If you want to have a great brand, you need to improve people's lives."
+
 
 Product Descriptions:
 - [17 Product Detail Page Best Practices](https://thegood.com/insights/product-detail-page/)
