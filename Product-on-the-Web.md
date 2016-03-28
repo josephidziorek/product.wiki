@@ -1,3 +1,6 @@
+Product Management:
+ - [Landing your dream job in Product Management](http://blog.tolpagorni.com/landing-your-dream-job-in-product-management?utm_medium=social&utm_source=linkedin)
+
 Customer Feedback:
 - [Crayola Colored Bubble Launcher](http://www.amazon.com/Crayola-03-7300-Colored-Bubble-Launcher/dp/B004B5G0TU)
 
