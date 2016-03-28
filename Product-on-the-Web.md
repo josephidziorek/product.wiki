@@ -9,7 +9,12 @@ Marketing:
 - [4 Examples of Fantastic Inbound Marketing Web Design](http://blog.hubspot.com/insiders/4-examples-of-fantastic-inbound-marketing-web-design)
 - [5 Examples of Great Inbound Marketing](http://www.shebangdesign.com/5-examples-of-great-inbound-marketing/#.Vvh4GBIrKvM)
 - [Can Marketing Save the World?](https://www.youtube.com/watch?v=a_kBLg6aaYw)
- - "If you want to have a great brand, you need to improve people's lives."
+ - First question, why: "If you want to have a great brand, you need to improve people's lives."
+ - Second question, what: "Take a point of pain and turn it into a point of pleasure. If you do this you will be able to differentiate your brand."
+ - "People are more likely to survive a plane crash than click on a banner ad"
+ - Apple Stores: no standing in line, no receipts, transfer files (genius bar), 2-foot table at genius bar for kids; keep improving the experience
+ - Zappos, the gold standard for customer service and customer referrals; hardly any advertising
+ - Brand is a lagging indicator of culture
 
 
 Product Descriptions:
