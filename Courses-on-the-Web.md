@@ -9,5 +9,7 @@
    * Focus: What are you spending your time and money on?
    * Focus: What are the two or three most important things?
    * Focus: Say no a lot, do not work really hard on the wrong things; no points for trying 
+   * Intensity: bias towards action, relentless operating rhythm
+   * Intensity: quick, do whatever it takes
 
 * [CS183C: Technology-enabled Blitzscaling — Stanford University, Fall 2015](https://www.youtube.com/watch?v=s3RrVmv5WwA&list=PLnsTB8Q5VgnVzh1S-VMCXiuwJglk5AV--)
