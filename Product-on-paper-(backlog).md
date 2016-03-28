@@ -1,5 +1,5 @@
 Backlog:
-* [_Hooked: How to Build Habit-Forming Products_](http://www.amazon.com/Hooked-How-Build-Habit-Forming-Products/dp/1591847788/ref=pd_bxgy_14_img_3?ie=UTF8&refRID=050PZS63WRRNAH4XRNVX)
+* [_Hooked: How to Build Habit-Forming Products_](http://www.amazon.com/Hooked-How-Build-Habit-Forming-Products/dp/1591847788/ref=pd_bxgy_14_img_3?ie=UTF8&refRID=050PZS63WRRNAH4XRNVX) by Nir Eyal 
 * [_Let My People Go Surfing: The Education of a Reluctant Businessman_](http://www.amazon.com/Let-People-
 Surfing-Education-Businessman/dp/0143037838/ref=sr_1_1?s=books&ie=UTF8&qid=1459126888&sr=1-1&keywords=let+my+people+go+surfing) by Yvon Chouinard 
 * [_Disrupted: My Misadventure in the Start-Up Bubble_](http://www.amazon.com/Disrupted-My-Misadventure-Start-Up-Bubble/dp/0316306088/ref=sr_1_1?ie=UTF8&qid=1459125376&sr=8-1&keywords=disrupted) by Dan Lyons
