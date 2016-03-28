@@ -1,3 +1,6 @@
+* [_Crossing the Chasm, 3rd Edition: Marketing and Selling Disruptive Products to Mainstream Customers_](http://www.amazon.com/Crossing-Chasm-3rd-Disruptive-Mainstream/dp/0062292986/ref=sr_1_1?s=books&ie=UTF8&qid=1459173026&sr=1-1&keywords=Crossing+the+Chasm%2C+3rd+Edition%3A+Marketing+and+Selling+Disruptive+Products+to+Mainstream+Customers) by Geoffrey A. Moore 
+* [_Leaders Eat Last: Why Some Teams Pull Together and Others Don’t_](http://www.amazon.com/Leaders-Eat-Last-Together-Others/dp/1591845327/ref=sr_1_1?s=books&ie=UTF8&qid=1459172985&sr=1-1&keywords=Leaders+Eat+Last%3A+Why+Some+Teams+Pull+Together+and+Others+Don%E2%80%99t) by Simon Sinek
+* [_Start with Why: How Great Leaders Inspire Everyone to Take Action_](http://www.amazon.com/Start-Why-Leaders-Inspire-Everyone/dp/1591846447/ref=sr_1_1?ie=UTF8&qid=1459172937&sr=8-1&keywords=start+with+why) by Simon Sinek
 * [_Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future_](http://www.amazon.com/Elon-Musk-SpaceX-Fantastic-Future-ebook/dp/B00KVI76ZS) by Ashlee Vance
 * [_Why the Allies Won_](http://www.amazon.com/Why-Allies-Won-Richard-Overy/dp/039331619X) by Richard Overy
 * [_Lean UX: Applying Lean Principles to Improve User Experience_](http://www.amazon.com/Lean-UX-Applying-Principles-Experience/dp/1449311652/ref=sr_1_1?ie=UTF8&qid=1459109816&sr=8-1&keywords=Lean+UX+Development) by Jeff Gothelf 
