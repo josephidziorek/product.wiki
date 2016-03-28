@@ -1,3 +1,6 @@
+Marketing:
+- [Inbound vs. Outbound: Why is inbound marketing better than outbound marketing?]( https://vtldesign.com/inbound-marketing/inbound-marketing-vs-outbound-marketing/)
+
 Product Descriptions:
 - [17 Product Detail Page Best Practices](https://thegood.com/insights/product-detail-page/)
 
