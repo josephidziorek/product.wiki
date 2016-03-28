@@ -15,6 +15,7 @@ Marketing:
  - Apple Stores: no standing in line, no receipts, transfer files (genius bar), 2-foot table at genius bar for kids; keep improving the experience
  - Zappos, the gold standard for customer service and customer referrals; hardly any advertising
  - Brand is a lagging indicator of culture
+ - Companies are becoming more transparent whether they like it or not; lag time between brand and culture is less and less, troublesome for companies where brand they are trying to portray is different than their internal culture
 
 
 Product Descriptions:
