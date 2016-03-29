@@ -7,12 +7,12 @@
   * Intensity: bias towards action, relentless operating rhythm
   * Intensity: quick, do whatever it takes
 
- * [Lecture 3](https://www.youtube.com/watch?v=ii1jcLg-eIQ&list=PL5q_lef6zVkaTY_cT1k7qFNF2TidHCe-1&index=3)
+* [Lecture 3](https://www.youtube.com/watch?v=ii1jcLg-eIQ&list=PL5q_lef6zVkaTY_cT1k7qFNF2TidHCe-1&index=3)
   * Mark Zuckerburg did not succeed because he was an expert in start-ups, because he understood his users
   * For start-ups, there is no "gaming" the system. The only real measure is building a product that people love.
   * If you want to learn French, go to France.
   * The way to generate good start-up ideas, is to start side projects
- * [Lecture 4 - Building Product, Talking to Users, and Growing (Adora Cheung)](https://www.youtube.com/watch?v=yP176MBG9Tk&list=PL5q_lef6zVkaTY_cT1k7qFNF2TidHCe-1&index=4)
+* [Lecture 4 - Building Product, Talking to Users, and Growing (Adora Cheung)](https://www.youtube.com/watch?v=yP176MBG9Tk&list=PL5q_lef6zVkaTY_cT1k7qFNF2TidHCe-1&index=4)
   * Should be able to describe the problem in one sentence. Is it a problem I have? Do other people have this problem?
 
 * [CS183C: Technology-enabled Blitzscaling — Stanford University, Fall 2015](https://www.youtube.com/watch?v=s3RrVmv5WwA&list=PLnsTB8Q5VgnVzh1S-VMCXiuwJglk5AV--)
