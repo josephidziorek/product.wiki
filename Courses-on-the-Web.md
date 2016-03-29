@@ -14,8 +14,10 @@
   * The way to generate good start-up ideas, is to start side projects
 * [Lecture 4 - Building Product, Talking to Users, and Growing (Adora Cheung)](https://www.youtube.com/watch?v=yP176MBG9Tk&list=PL5q_lef6zVkaTY_cT1k7qFNF2TidHCe-1&index=4)
   * Should be able to describe the problem in one sentence. Is it a problem I have? Do other people have this problem?
-  * Become an expert, learn a lot.
-  * Identify customer segments
-  * Storyboard ideal user experience
+  * Become an expert, learn a lot; you can watch basketball all you want, but you learn by playing
+   * Read everything
+  * Identify customer segments: matter of focusing on their needs
+  * Storyboard ideal user experience: how are you going to solve the problem
+   * how does the customer find out about you? They come to your site, then sign-up, and after they finish using, what's the next experience?
 
 * [CS183C: Technology-enabled Blitzscaling — Stanford University, Fall 2015](https://www.youtube.com/watch?v=s3RrVmv5WwA&list=PLnsTB8Q5VgnVzh1S-VMCXiuwJglk5AV--)
