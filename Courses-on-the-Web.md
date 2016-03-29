@@ -12,4 +12,9 @@
    * Intensity: bias towards action, relentless operating rhythm
    * Intensity: quick, do whatever it takes
 
+ * [Lecture 3](https://www.youtube.com/watch?v=ii1jcLg-eIQ&list=PL5q_lef6zVkaTY_cT1k7qFNF2TidHCe-1&index=3)
+  * Mark Zuckerburg did not succeed because he was an expert in start-ups, because he understood his users
+  * For start-ups, there is no "gaming" the system. The only real measure is building a product that people love.
+  * If you want to learn French, go to France.
+  * The way to generate good start-up ideas, is to start side projects
 * [CS183C: Technology-enabled Blitzscaling — Stanford University, Fall 2015](https://www.youtube.com/watch?v=s3RrVmv5WwA&list=PLnsTB8Q5VgnVzh1S-VMCXiuwJglk5AV--)
