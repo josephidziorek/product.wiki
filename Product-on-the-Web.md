@@ -1,3 +1,6 @@
+Customer Development: 
+* [What is customer development?](http://www.startuplessonslearned.com/2008/11/what-is-customer-development.html)
+
 Product Management:
  - [Landing your dream job in Product Management](http://blog.tolpagorni.com/landing-your-dream-job-in-product-management?utm_medium=social&utm_source=linkedin)
 
