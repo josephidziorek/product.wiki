@@ -4,6 +4,7 @@ Customer Development:
 Product Management:
  - [Landing your dream job in Product Management](http://blog.tolpagorni.com/landing-your-dream-job-in-product-management?utm_medium=social&utm_source=linkedin)
  - [The 4 Most Common Barriers to Outcome-Based Product Management](http://www.producttalk.org/2015/10/barriers-to-outcome-based-product-management/)
+ - [Building a SaaS product - it’s not a democracy (https://receptive.io/blog/2016/03/16/its_not_a_democracy.html)
 
 Customer Feedback:
 - [Crayola Colored Bubble Launcher](http://www.amazon.com/Crayola-03-7300-Colored-Bubble-Launcher/dp/B004B5G0TU)
