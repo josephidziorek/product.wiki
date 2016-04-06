@@ -11,6 +11,7 @@ Customer Feedback:
 
 Start-ups:
 - [My Year in Startup Hell](http://fortune.com/disrupted-excerpt-hubspot-startup-dan-lyons/)
+- [5 Simple Rules to not let your startup walk into the sunset!](http://allaboutmanagement.tumblr.com/?og=1)
 
 Marketing:
 - [Inbound vs. Outbound: Why is inbound marketing better than outbound marketing?]( https://vtldesign.com/inbound-marketing/inbound-marketing-vs-outbound-marketing/)
