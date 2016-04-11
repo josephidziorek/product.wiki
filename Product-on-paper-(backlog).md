@@ -1,4 +1,5 @@
 Backlog:
+* [_Leading the Starbucks Way: 5 Principles for Connecting with Your Customers, Your Products and Your People_](http://www.amazon.com/Leading-Starbucks-Way-Principles-Connecting/dp/0071801251/ref=sr_1_5?ie=UTF8&qid=1460351100&sr=8-5&keywords=starbucks+books) Joseph Michelli  
 * [_Hooked: How to Build Habit-Forming Products_](http://www.amazon.com/Hooked-How-Build-Habit-Forming-Products/dp/1591847788/ref=pd_bxgy_14_img_3?ie=UTF8&refRID=050PZS63WRRNAH4XRNVX) by Nir Eyal 
 * [_Let My People Go Surfing: The Education of a Reluctant Businessman_](http://www.amazon.com/Let-People-
 Surfing-Education-Businessman/dp/0143037838/ref=sr_1_1?s=books&ie=UTF8&qid=1459126888&sr=1-1&keywords=let+my+people+go+surfing) by Yvon Chouinard 
