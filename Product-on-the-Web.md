@@ -10,9 +10,13 @@ Product Management:
  - [The 4 Most Common Barriers to Outcome-Based Product Management](http://www.producttalk.org/2015/10/barriers-to-outcome-based-product-management/)
  - [Building a SaaS product - it’s not a democracy](https://receptive.io/blog/2016/03/16/its_not_a_democracy.html)
  - [Product Requirement Documents Must Die](http://www.mindtheproduct.com/2016/03/product-requirement-documents-must-die/)
+ - [Platforms instead of products: the new normal](https://www.linkedin.com/pulse/platforms-instead-products-new-normal-thierry-lillette)
 
 Customer Feedback:
 - [Crayola Colored Bubble Launcher](http://www.amazon.com/Crayola-03-7300-Colored-Bubble-Launcher/dp/B004B5G0TU)
+
+Scrum:
+- [What’s the Problem with Scrum, and How can we Fix it?](http://agilelion.com/agile-kanban-cafe/what%E2%80%99s-problem-scrum-and-how-can-we-fix-it)
 
 Start-ups:
 - [My Year in Startup Hell](http://fortune.com/disrupted-excerpt-hubspot-startup-dan-lyons/)
