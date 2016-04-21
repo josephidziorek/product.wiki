@@ -13,6 +13,7 @@ Product Management:
  - [Product Requirement Documents Must Die](http://www.mindtheproduct.com/2016/03/product-requirement-documents-must-die/)
  - [Platforms instead of products: the new normal](https://www.linkedin.com/pulse/platforms-instead-products-new-normal-thierry-lillette)
  - [Use Product Strategy or Roadmap?](http://blog.tolpagorni.com/product-strategy-or-roadmap?utm_content=28811468&utm_medium=social&utm_source=linkedin)
+ - [What Is The Difference Between Wireframe, Mockup and Prototype?](http://brainhub.eu/blog/2016/04/20/difference-between-wireframe-mockup-prototype/)
 
 Customer Feedback:
 - [Crayola Colored Bubble Launcher](http://www.amazon.com/Crayola-03-7300-Colored-Bubble-Launcher/dp/B004B5G0TU)
