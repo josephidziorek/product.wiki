@@ -43,6 +43,9 @@ Marketing:
 Product Descriptions:
 - [17 Product Detail Page Best Practices](https://thegood.com/insights/product-detail-page/)
 
+Pricing:
+- [4 Assumptions that Product Managers Must Challenge when Setting Price](http://starvisionpartners.com/4-assumptions-that-product-managers-must-challenge-when-setting-price/)
+
 Talks:
 - [Purpose](https://www.youtube.com/watch?v=fh89ZhfVHOU) by Shishir Mehrotra
 
