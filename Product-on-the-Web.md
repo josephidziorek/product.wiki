@@ -2,6 +2,8 @@ Career:
 * [Landing your dream job in Product Management](http://blog.tolpagorni.com/landing-your-dream-job-in-product-management?utm_medium=social&utm_source=linkedin)
 * [First 90 Days as Product Manager – 32 Must Dos] (https://designyourthinking.com/first-90-days-as-product-manager-32-must-dos/)
 * [Mastering the Product Management Interview](https://www.linkedin.com/pulse/mastering-product-management-interview-gabriel-steinhardt)
+* [First 90 Days as Product Manager – 32 Must Dos](https://designyourthinking.com/first-90-days-as-product-manager-32-must-dos/)
+* 
 
 Customer Development: 
 * [What is customer development?](http://www.startuplessonslearned.com/2008/11/what-is-customer-development.html)
