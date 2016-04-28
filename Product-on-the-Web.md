@@ -51,6 +51,9 @@ Pricing:
 Talks:
 - [Purpose](https://www.youtube.com/watch?v=fh89ZhfVHOU) by Shishir Mehrotra
 
+Presentations:
+- [12-Steps To A Killer Product Presentation](https://designyourthinking.com/12-steps-to-a-killer-product-presentation/)
+
 Books lists:
 - [The Ten Most Important Books To Expand Your Brain](https://medium.com/life-learning/the-ten-most-important-books-to-expand-your-brain-a387cc0c5db6#.5gyesud9h)
 - [Foster School of Business: Entrepreneur reading list](http://depts.washington.edu/foster/entrepreneur-reading-list/)
