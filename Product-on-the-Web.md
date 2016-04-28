@@ -2,6 +2,7 @@ Career:
 * [Landing your dream job in Product Management](http://blog.tolpagorni.com/landing-your-dream-job-in-product-management?utm_medium=social&utm_source=linkedin)
 * [First 90 Days as Product Manager – 32 Must Dos] (https://designyourthinking.com/first-90-days-as-product-manager-32-must-dos/)
 * [Mastering the Product Management Interview](https://www.linkedin.com/pulse/mastering-product-management-interview-gabriel-steinhardt)
+* [Stephen Covey‘s Time Management Matrix Explained](http://www.planetofsuccess.com/blog/2015/stephen-coveys-time-management-matrix-explained/)
 
 
 Customer Development: 
