@@ -4,6 +4,8 @@ Career:
 * [Mastering the Product Management Interview](https://www.linkedin.com/pulse/mastering-product-management-interview-gabriel-steinhardt)
 * [Stephen Covey‘s Time Management Matrix Explained](http://www.planetofsuccess.com/blog/2015/stephen-coveys-time-management-matrix-explained/)
 
+Interviewing:
+* [Rackspace Interview Process](https://journal.paul.querna.org/articles/2014/04/27/rackspce-interview-process/)
 
 Customer Development: 
 * [What is customer development?](http://www.startuplessonslearned.com/2008/11/what-is-customer-development.html)
