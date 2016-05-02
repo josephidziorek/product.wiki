@@ -25,6 +25,7 @@ Product Management:
  - [Use Product Strategy or Roadmap?](http://blog.tolpagorni.com/product-strategy-or-roadmap?utm_content=28811468&utm_medium=social&utm_source=linkedin)
  - [What Is The Difference Between Wireframe, Mockup and Prototype?](http://brainhub.eu/blog/2016/04/20/difference-between-wireframe-mockup-prototype/)
  - [The invisible path to becoming a product manager](https://blog.howdy.ai/the-invisible-path-to-becoming-a-product-manager-326f323683f5#.tx5uxt8jp)
+- [How to Build a Brilliant Visual Product Roadmap](http://pragmaticmarketing.com/resources/how-to-build-a-brilliant-visual-product-roadmap?sthash.geXHk0DT.mjjo)
 
 Customer Feedback:
 - [Crayola Colored Bubble Launcher](http://www.amazon.com/Crayola-03-7300-Colored-Bubble-Launcher/dp/B004B5G0TU)
@@ -68,6 +69,10 @@ Books lists:
 - [Focus School of Business: Macroeconomic Trends](http://foster.uw.edu/research-brief/foster-faculty-recommend-favorite-books-on-macroeconomic-trends/)
 - [Bill Gates Best Books 2015](https://www.gatesnotes.com/About-Bill-Gates/Best-Books-2015)
 - [12 books recommended by Jeff Bezos] (https://medium.com/@Autotelic/the-12-books-jeff-bezos-wants-you-to-read-8bd6b22fc2e0#.7mov8tjmd)
+
+Storyboarding:
+- [8 Steps Great Storyboarding](http://www.slideshare.net/interviewcoach/8-steps-great-storyboarding-by-jake-knapp-google-ventures)
+
 
 Infographics:
  - [The Product Manager’s Manifesto — Infographic](https://medium.com/medha-ghatikesh/the-product-manager-s-manifesto-infographic-633527b2567e#.nzj222uha) 
