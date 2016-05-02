@@ -1,3 +1,6 @@
+Must watch:
+- [Steve Jobs on "Think Different"](https://www.youtube.com/watch?v=9GMQhOm-Dqo)
+
 Career:
 * [Landing your dream job in Product Management](http://blog.tolpagorni.com/landing-your-dream-job-in-product-management?utm_medium=social&utm_source=linkedin)
 * [First 90 Days as Product Manager – 32 Must Dos] (https://designyourthinking.com/first-90-days-as-product-manager-32-must-dos/)
