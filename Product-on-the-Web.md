@@ -1,5 +1,7 @@
 Must watch:
 - [Steve Jobs on "Think Different"](https://www.youtube.com/watch?v=9GMQhOm-Dqo)
+- [Think Different Commercial](https://www.youtube.com/watch?v=Rzu6zeLSWq8)
+- [Apple 1984 Super Bowl Commercial Introducing Macintosh Computer](https://www.youtube.com/watch?v=2zfqw8nhUwA)
 
 Career:
 * [Landing your dream job in Product Management](http://blog.tolpagorni.com/landing-your-dream-job-in-product-management?utm_medium=social&utm_source=linkedin)
