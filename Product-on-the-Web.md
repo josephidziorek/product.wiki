@@ -26,6 +26,7 @@ Product Management:
  - [What Is The Difference Between Wireframe, Mockup and Prototype?](http://brainhub.eu/blog/2016/04/20/difference-between-wireframe-mockup-prototype/)
  - [The invisible path to becoming a product manager](https://blog.howdy.ai/the-invisible-path-to-becoming-a-product-manager-326f323683f5#.tx5uxt8jp)
 - [How to Build a Brilliant Visual Product Roadmap](http://pragmaticmarketing.com/resources/how-to-build-a-brilliant-visual-product-roadmap?sthash.geXHk0DT.mjjo)
+- [My Role Models for Successful Product Managers](https://medium.com/a-data-driven-guy/my-role-models-for-successful-product-managers-36bddd23cf66#.yyxlt0nei)
 
 Customer Feedback:
 - [Crayola Colored Bubble Launcher](http://www.amazon.com/Crayola-03-7300-Colored-Bubble-Launcher/dp/B004B5G0TU)
