@@ -1,1 +1,1 @@
-[Jira] - (https://www.atlassian.com/software/jira) Not many tools, one tool. JIRA Software is built for every member of your software team to plan, track, and release great software.
+[Jira](https://www.atlassian.com/software/jira): Not many tools, one tool. JIRA Software is built for every member of your software team to plan, track, and release great software.
