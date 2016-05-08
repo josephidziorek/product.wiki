@@ -58,6 +58,9 @@ Product Descriptions:
 Pricing:
 - [4 Assumptions that Product Managers Must Challenge when Setting Price](http://starvisionpartners.com/4-assumptions-that-product-managers-must-challenge-when-setting-price/)
 
+Communication:
+- [Why Trickle-Down Communication Is Bad Practice](https://www.linkedin.com/pulse/why-trickle-down-distribution-bad-practice-jim-schibler)
+
 Talks:
 - [Purpose](https://www.youtube.com/watch?v=fh89ZhfVHOU) by Shishir Mehrotra
 
