@@ -17,6 +17,7 @@
 * Every employee relationship should be bidirectional in nature; it should be clear how the employee benefits and how the employer benefits.
 
 **Chapter 3: Building Alignment in a Tour of Duty**
+
 It is likely that employees will not spend their entire life at your company anymore. As a result, _alignment_ in this context means that managers/employees should explicitly seek and highlight the commonality between the company's purpose and the employee's career purpose and values. In other words, seek for mutually beneficial experiences that will provide value to both parties.
 * Your task is to build alignment with regard to the employee's specific mission objective, not their entire life.
 * Who do you look at and say, "I want to be her someday?"
