@@ -59,6 +59,24 @@ Employees are invaluable resources to bring customer and market intelligence bac
 * At LinkedIn, employees can use any room, space, or facility on the corporate campus for any external group.
 *If you're not actively taking what employees learn from their networks and brining that knowledge back into the company to help solve challenges, its as if you're flying millions of miles a year without bothering to attach your frequent flyer number to the reservations.
 
-Chapter 7: Corporate Alumni Networks
-Chapter 8: Implementing an Alumni Network
-Conclusion:
+**Chapter 7: Corporate Alumni Networks**
+* LinkedIn, Tesla, YouTube, Yelp, Yammer, SpaceX. What do all of these companies have in common? All of these companies were founded by alumni from PayPal.
+* When you launch an alumni network, the precise return is hard to measure, and might not show up for years. Just as uncertainty doesn't equal risky, unpredictably doesn't equal low value.
+* "dig the well before you get thirsty" i.e., Why wait until you have a dire need before you develop a skill? Why wait until you are riddled with disease before you begin looking after your health? Why wait until you find yourself penniless before you begin to build a part-time income? Why wait until you find yourself without friends before you learn networking skills? 
+  * You cannot wait until you are thirsty to begin digging a well
+  * If you do, you will likely die of thirst before you get the water you need
+  * You must prepare ahead of time, before the need arises
+
+**Chapter 8: Implementing an Alumni Network**
+* Lifetime employment is out, but lifetime alliance is in.
+ 
+**Conclusion:**
+* A business without long-term thinking is a business that's unable to invest in the future. A business without long-term thinking is a business that's unable to invest in the future. And a business that isn't investing in tomorrow's opportunities and technologies is a company already in the process of dying.
+
+There were three central themes to the book: 1) tours of duty 2) employee network intelligence 3) alumni networks
+
+Many companies are not intentionally about their employees careers and values and thus when a new opportunity comes along, the employee will make the change. With the understanding that employees will not work at one place forever, it is to the benefit of companies to make alliances with employees during their tenure and afterwards. To promote alliances, the book discuss three specific types of "tours of duties" or purposeful missions: rotational (new employees), transformational (personal and company growth), and rotational (long-term investment). For moral of the story is to be intentional, honest, and opportunistic with employees careers and values. Otherwise, in a networked age, employees will leave at the first opportunity of a "tour of duty" somewhere else.
+
+Perhaps a cross section between social engineering and customer development, employee network intelligence is a way of leveraging the knowledge that the vast network that your employees have. Not leveraging this knowledge intentionally is like flying 250,000 miles in a year and failing to enter in a frequent flier number.
+
+The third part of the book underwhelmingly discussed implementing alumni networks. It should come as not surprise, that there is a LinkdedIn group for the The Alliance Network.
