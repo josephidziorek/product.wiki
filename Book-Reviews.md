@@ -27,13 +27,19 @@ It is likely that employees will not spend their entire life at your company any
 
 **Chapter 4: Implementing Transformational Tours of Duty**
 
-The goal is to select a mission objective that helps the company, but also provides an opportunity for the employee to grow.
+The goal is to select a mission objective that helps the company, but also provides an opportunity for the employee to grow. 
 * At LinkedIn, for example, managers ask, "How will the company be _transformed_ by this employee?"
 * Losing a valued employee is one of a manager's greatest fears. But it happens, and for many valid reasons. No company has ever been able to retain all of its top performers in perpetuity.
 * The alliance is ethical, not legal, and the tour of duty is an informal agreement to respect and honor a key relationship.
 * The great management theorist Peter Drucker put it best when he wrote, "What gets measured, gets managed." If you carefully manage leading indicators such as mission alignment, an employee's ability to gather network intelligence, or general satisfaction during tours of duty check-ins, you'll successfully manage lagging indicators such as employee retention or engagement.
 
-Chapter 5: Employee Network Intelligence
+**Chapter 5: Employee Network Intelligence**
+
+Employees are invaluable resources to bring customer and market intelligence back into the product team and ultimately to make better products. The intelligence leveraged by your organization's people is the most effective way for your organization to engage with and learn from the outside world.
+* "The most meaningful way to differentiate your company from your competition, the best way to put distance between you and the crowd, is to do an outstanding job with information. How you gather, manage, and use information will determine whether you win or lose." Bill Gates
+* When faced with a difficult problem, our natural tendency is to assemble all of the smartest people into a room. But you can't rely on the information circulating in the brains of your current employees. There are more smart people outside your company than inside it.
+* An individual's career accelerates with the strength of his or her network - I^We
+
 Chapter 6: Implementing Network Intelligence
 Chapter 7: Corporate Alumni Networks
 Chapter 8: Implementing an Alumni Network
