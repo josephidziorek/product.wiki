@@ -25,7 +25,14 @@ It is likely that employees will not spend their entire life at your company any
 * "Far and away the best prize that life has to offer is the chance to work hard at work worth doing" - Theodore Roosevelt 
 * Interview Question: Tell me in three to five minutes your life's journey and how it led you to be the person you are today... touching on major moments in your life that helped define who you are and your approach to business and leadership, such as dealign with adverse experiences like a bully, the death of a loved one, or major decisions that went wrong." Interestingly, when used as an interview question, the interviewer goes first to set the example and to model vulnerability for the candidate. 
 
-Chapter 4: Implementing Transformational Tours of Duty
+**Chapter 4: Implementing Transformational Tours of Duty**
+
+The goal is to select a mission objective that helps the company, but also provides an opportunity for the employee to grow.
+* At LinkedIn, for example, managers ask, "How will the company be _transformed_ by this employee?"
+* Losing a valued employee is one of a manager's greatest fears. But it happens, and for many valid reasons. No company has ever been able to retain all of its top performers in perpetuity.
+* The alliance is ethical, not legal, and the tour of duty is an informal agreement to respect and honor a key relationship.
+* The great management theorist Peter Drucker put it best when he wrote, "What gets measured, gets managed." If you carefully manage leading indicators such as mission alignment, an employee's ability to gather network intelligence, or general satisfaction during tours of duty check-ins, you'll successfully manage lagging indicators such as employee retention or engagement.
+
 Chapter 5: Employee Network Intelligence
 Chapter 6: Implementing Network Intelligence
 Chapter 7: Corporate Alumni Networks
