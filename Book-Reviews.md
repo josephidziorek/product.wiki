@@ -16,7 +16,13 @@
   * Foundational: The company has become the foundation of the person's career and even life, and the employee has become one of the foundations of the company.
 * Every employee relationship should be bidirectional in nature; it should be clear how the employee benefits and how the employer benefits.
 
-Chapter 3: Building Alignment in a Tour of Duty
+**Chapter 3: Building Alignment in a Tour of Duty**
+* Your task is to build alignment with regard to the employee's specific mission objective, not their entire life.
+* Who do you look at and say, "I want to be her someday?"
+* If you find a colleague has a difficult time articulating their values: ask a colleague to jot down the names of three people they admire. Then, next to each name, list three qualities they most admire about each person (nine total). Finally, rank these qualities in order of importance.
+* "Far and away the best prize that life has to offer is the chance to work hard at work worth doing" - Theodore Roosevelt 
+* Interview Question: Tell me in three to five minutes your life's journey and how it led you to be the person you are today... touching on major moments in your life that helped define who you are and your approach to business and leadership, such as dealign with adverse experiences like a bully, the death of a loved one, or major decisions that went wrong." Interestingly, when used as an interview question, the interviewer goes first to set the example and to model vulnerability for the candidate. 
+
 Chapter 4: Implementing Transformational Tours of Duty
 Chapter 5: Employee Network Intelligence
 Chapter 6: Implementing Network Intelligence
