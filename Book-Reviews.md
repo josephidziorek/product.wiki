@@ -12,7 +12,8 @@
 * Employees don't need your permission to switch companies, and if you try to assert that right, they'll simply make their move behind your back.
 * Types of tours:
   * Rotational: Structured program of finite duration, usually aimed at entry-level employees. The purpose is to allow both parties to assess the potential long-term fit between employer and employee.
-  *Transformational: The focus is less on a fixed time period and more on the completion of a specific mission. Employees will have the opportunity to transform both their career and the company.
+  * Transformational: The focus is less on a fixed time period and more on the completion of a specific mission. Employees will have the opportunity to transform both their career and the company.
+  * Foundational: The company has become the foundation of the person's career and even life, and the employee has become one of the foundations of the company.
 
 Chapter 3: Building Alignment in a Tour of Duty
 Chapter 4: Implementing Transformational Tours of Duty
