@@ -14,6 +14,7 @@
   * Rotational: Structured program of finite duration, usually aimed at entry-level employees. The purpose is to allow both parties to assess the potential long-term fit between employer and employee.
   * Transformational: The focus is less on a fixed time period and more on the completion of a specific mission. Employees will have the opportunity to transform both their career and the company.
   * Foundational: The company has become the foundation of the person's career and even life, and the employee has become one of the foundations of the company.
+* Every employee relationship should be bidirectional in nature; it should be clear how the employee benefits and how the employer benefits.
 
 Chapter 3: Building Alignment in a Tour of Duty
 Chapter 4: Implementing Transformational Tours of Duty
