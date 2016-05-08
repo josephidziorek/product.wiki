@@ -8,7 +8,7 @@
 * **Outbound Marketing**: Outbound marketing, or traditional marketing, is the marketing we grew up with: radio, TV, newspapers, magazines, direct-mail, billboards, event sponsorships, etc. The traditional outbound strategy can even be found in such digital distribution forms as email blasts, banner ads, PPC, and SPAM.
 
 **P**
-* **Profit and Loss Statement**: A profit and loss statement (P&L), also known as an income statement, is a financial report that shows a company's revenues and expenses over a given period of time, usually a fiscal quarter or year. It is one of four major statements in the financial reporting process, and it shows the organization's net profit or loss during that time.
+* **Profit and Loss Statement**: A profit and loss statement (P&L), also known as an income statement, is a financial report that shows a company's revenues and expenses over a given period of time, usually a fiscal quarter or year. It is one of four major statements in the financial reporting process, and it shows the organization's net profit or loss during that time. [Example](http://startupguide.com/entrepreneurship/startup-plan/)
 
 
 **S**
