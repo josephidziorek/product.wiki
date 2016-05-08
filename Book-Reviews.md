@@ -39,10 +39,26 @@ Employees are invaluable resources to bring customer and market intelligence bac
 * "The most meaningful way to differentiate your company from your competition, the best way to put distance between you and the crowd, is to do an outstanding job with information. How you gather, manage, and use information will determine whether you win or lose." Bill Gates
 * When faced with a difficult problem, our natural tendency is to assemble all of the smartest people into a room. But you can't rely on the information circulating in the brains of your current employees. There are more smart people outside your company than inside it.
 * An individual's career accelerates with the strength of his or her network - I^We
-* Great story about how employee network intelligence about how PayPal employees learned the strategy of their competitors. Billpoint, a competitor, believed that a deep banking relationship with Wells Fargo provided an overwhelming advantage over PayPal. Contrary to Billpoint's belieft, companies and users on eBay did not consider a deep banking relationship relevant. They placed far greater value on ease of use, espcially in email communications. Never heard of Billpoint, that's because eBay won.
+* Great story about how employee network intelligence about how PayPal employees learned the strategy of their competitors. Billpoint, a competitor, believed that a deep banking relationship with Wells Fargo provided an overwhelming advantage over PayPal. Contrary to Billpoint's belief, companies and users on eBay did not consider a deep banking relationship relevant. They placed far greater value on ease of use, especially in email communications. Never heard of Billpoint, that's because eBay won.
 * Network intelligence should be tapped ethically - no need for costumes, dumpster diving, fake email accounts.
 * During PayPal's direct conversations with folks at Billpoint, never did Billpoint employees stop to ask the same questions to PayPal's employees: How they viewed the market.
-Chapter 6: Implementing Network Intelligence
+
+**Chapter 6: Implementing Network Intelligence**
+* Many companies, especially public ones, expend their precious energy playing defense, trying to keep their employees from spilling the beans.
+* Here are some questions to ask:
+  * How is a key technology trend (e.g., "Big Data") shaping our industry?
+  * What are other companies (and competitors) doing that's working or not working?
+  * What are our customers' sentiments, what is motivating them, and how have they changed?
+  * Who are the key people in our industry that we should engage with?
+  * What are the hiring trends in our industry?
+  * Who are the new entrants in the marketplace and which of them are doing interesting things? 
+* Social strategy: Social media engagement can translate into bottom line rules. For example, the average HubSpot employee has 6.2 times the number of connections than the average LinkedIn member, and those employees share, comment, or like updates at eight times the average rate.
+* _Interesting person fund_: money earmarked for coffees and meals with interesting people in their network. 
+* HubSpot's Learning Meals: enable's employees to take anyone out for a meal as long as the employee thinks they'll learn something. LinkedIn has a similar policy.
+* Mox, a Seattle-based marketing software start-up, encourages its employees to engage in speaking opportunities. If you get a speaking spot at an event, Moz will cover the travel and accommodations.
+* At LinkedIn, employees can use any room, space, or facility on the corporate campus for any external group.
+*If you're not actively taking what employees learn from their networks and brining that knowledge back into the company to help solve challenges, its as if you're flying millions of miles a year without bothering to attach your frequent flyer number to the reservations.
+
 Chapter 7: Corporate Alumni Networks
 Chapter 8: Implementing an Alumni Network
 Conclusion:
