@@ -1,4 +1,5 @@
 
+**_The Alliance_ by Reid Hoffman**
 
 **Chapter 1: Employment in the Networked Age**
 * The fundamental disconnect of modern employment: the employer-employee relationship is based on a dishonest conversation
