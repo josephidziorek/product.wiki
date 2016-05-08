@@ -39,7 +39,9 @@ Employees are invaluable resources to bring customer and market intelligence bac
 * "The most meaningful way to differentiate your company from your competition, the best way to put distance between you and the crowd, is to do an outstanding job with information. How you gather, manage, and use information will determine whether you win or lose." Bill Gates
 * When faced with a difficult problem, our natural tendency is to assemble all of the smartest people into a room. But you can't rely on the information circulating in the brains of your current employees. There are more smart people outside your company than inside it.
 * An individual's career accelerates with the strength of his or her network - I^We
-
+* Great story about how employee network intelligence about how PayPal employees learned the strategy of their competitors. Billpoint, a competitor, believed that a deep banking relationship with Wells Fargo provided an overwhelming advantage over PayPal. Contrary to Billpoint's belieft, companies and users on eBay did not consider a deep banking relationship relevant. They placed far greater value on ease of use, espcially in email communications. Never heard of Billpoint, that's because eBay won.
+* Network intelligence should be tapped ethically - no need for costumes, dumpster diving, fake email accounts.
+* During PayPal's direct conversations with folks at Billpoint, never did Billpoint employees stop to ask the same questions to PayPal's employees: How they viewed the market.
 Chapter 6: Implementing Network Intelligence
 Chapter 7: Corporate Alumni Networks
 Chapter 8: Implementing an Alumni Network
