@@ -1,5 +1,31 @@
 **_An Astronaut's Guide to Life on Earth_ by Col. Chris Hadfield**
+**Chapter 1: The Trip Takes a Lifetime**
+* Astronauts are taught to view the world and themselves differently - "thinking like an astronaut"
 
+**Chapter 2: Have an Attitude**
+* There's really just one thing I can control: my attitude during the journey.
+* Chris was planning on going to a Elton John concert. In his mind, he envisioned Elton inviting him up on stage to play a song. To prepare for this unlikely moment, Chris actually practiced, so if it did happen, he was ready to play "Rocket Man"
+
+
+**Chapter 3: The Power of Negative Thinking**
+* People tend to think astronauts have the courage of super-her or maybe the emotional range of a robot. But in order to stay calm in high-stress, high-stakes situations, all you really need is knowledge. Sure, you might feel a little nervous or stressed or hyper-alert. But what you won't feel is terrified.
+* strongest possible armor to defend against fear: hard-won confidence
+* "Working the problem" is the NASA-speak for descending one decision tree after another.
+* Challenger and Columbia failures - there's absolutely nothing the crew can do
+* Part of preparing for the worst is keeping in mind that your sim itself may be based on the wrong assumptions, in which case you'll draw the wrong, perfectly polished conclusions.
+* Anticipating problems and figuring out how to solve them is actually the opposite of worrying: it's productive 
+* My optimism and confidence come not from feeling I'm luckier than other mortals, and they sure don't come from visualizing victory. They're the result of a lifetime spent visualizing defeat and figuring out how to prevent it.
+
+**Chapter 4: Sweat the Small Stuff**
+**Chapter 5: The Last People in the World**
+**Chapter 6: What's the Next Thing That Could Kill Me?"**
+**Chapter 7: Tranquility Base, Kazakhstan**
+**Chapter 8: How to Get Blasted (and Feel Good the Next Day)**
+**Chapter 9: Aim to Be a Zero**
+**Chapter 10: Life off Earth**
+**Chapter 11: Square Astronaut, Round Hole**
+**Chapter 12: Soft Landings**
+**Chapter 13: Climbing Down the Ladder**
 
 
 
