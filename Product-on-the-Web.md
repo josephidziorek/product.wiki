@@ -17,6 +17,7 @@ Customer Development:
 * [What is customer development?](http://www.startuplessonslearned.com/2008/11/what-is-customer-development.html)
 
 Product Management:
+ - [9 Useful Apps for Product Managers](https://medium.com/product-hunt/9-useful-apps-for-product-managers-86e8200e39c3#.cudbsidh7)
  - [Landing your dream job in Product Management](http://blog.tolpagorni.com/landing-your-dream-job-in-product-management?utm_medium=social&utm_source=linkedin)
  - [The 4 Most Common Barriers to Outcome-Based Product Management](http://www.producttalk.org/2015/10/barriers-to-outcome-based-product-management/)
  - [Building a SaaS product - it’s not a democracy](https://receptive.io/blog/2016/03/16/its_not_a_democracy.html)
