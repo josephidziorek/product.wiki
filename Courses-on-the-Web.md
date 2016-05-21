@@ -23,3 +23,7 @@
 * [CS183C: Technology-enabled Blitzscaling — Stanford University, Fall 2015](https://www.youtube.com/watch?v=s3RrVmv5WwA&list=PLnsTB8Q5VgnVzh1S-VMCXiuwJglk5AV--)
 
 * [Agile Development Using Ruby on Rails - Basics](https://www.edx.org/course/agile-development-using-ruby-rails-uc-berkeleyx-cs169-1x?utm_source=edX+Course+Announcements+Mailing+List&utm_campaign=78546a4e64-20160517_StudentNewsletterEveryone&utm_medium=email&utm_term=0_237694b56d-78546a4e64-84695769)
+
+* [Product Design: The Delft Design Approach](https://www.edx.org/course/product-design-delft-design-approach-delftx-dda691x-0?utm_source=edX+Course+Announcements+Mailing+List&utm_campaign=78546a4e64-20160517_StudentNewsletterEveryone&utm_medium=email&utm_term=0_237694b56d-78546a4e64-84695769)
+
+* [Financial Programming and Policies, Part 1: Macroeconomic Accounts & Analysis](https://www.edx.org/course/financial-programming-policies-part-1-imfx-fpp-1x-1?utm_source=edX+Course+Announcements+Mailing+List&utm_campaign=78546a4e64-20160517_StudentNewsletterEveryone&utm_medium=email&utm_term=0_237694b56d-78546a4e64-84695769)
