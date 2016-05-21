@@ -21,3 +21,5 @@
    * how does the customer find out about you? They come to your site, then sign-up, and after they finish using, what's the next experience?
 
 * [CS183C: Technology-enabled Blitzscaling — Stanford University, Fall 2015](https://www.youtube.com/watch?v=s3RrVmv5WwA&list=PLnsTB8Q5VgnVzh1S-VMCXiuwJglk5AV--)
+
+* [Agile Development Using Ruby on Rails - Basics](https://www.edx.org/course/agile-development-using-ruby-rails-uc-berkeleyx-cs169-1x?utm_source=edX+Course+Announcements+Mailing+List&utm_campaign=78546a4e64-20160517_StudentNewsletterEveryone&utm_medium=email&utm_term=0_237694b56d-78546a4e64-84695769)
