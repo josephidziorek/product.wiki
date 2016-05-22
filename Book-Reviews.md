@@ -17,6 +17,14 @@
 * My optimism and confidence come not from feeling I'm luckier than other mortals, and they sure don't come from visualizing victory. They're the result of a lifetime spent visualizing defeat and figuring out how to prevent it.
 
 **Chapter 4: Sweat the Small Stuff**
+* When you are an astronaut, the small stuff matters. Something as small as an excess water drop mixing with solution that wasn't fully whipped of a visor can cause an astronaut to go blind. In this case, it happened during a space walk and the astronaut had no ability to wipe his eye.
+* An astronaut who doesn't sweat the small stuff is a dead astronaut. 
+* I couldn't afford to be unprepared in any situation where I was going to be evaluated, formally or not. I had to be ready, always.
+* If you're striving for excellence - whether it's in playing the guitar or flying a jet - there's no such thing as over-preparation. It's your best chance of improve your odds.
+* In any field, it's a plus if you view criticism as potentially helpful advice rather than as a personal attack. But for an astronaut, depersonalizing criticism is a basic survival skill.
+* NASA collects all "lessons learned" into a compendium that now lists thousands of problematic situations.
+
+
 **Chapter 5: The Last People in the World**
 **Chapter 6: What's the Next Thing That Could Kill Me?"**
 **Chapter 7: Tranquility Base, Kazakhstan**
