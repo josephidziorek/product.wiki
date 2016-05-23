@@ -1,5 +1,5 @@
 Backlog:
-* [_The Start-up of You_](https://www.amazon.com/Start-up-You-Future-Yourself-Transform-ebook/dp/B0050DIWHU)
+* [_The Start-up of You_](https://www.amazon.com/Start-up-You-Future-Yourself-Transform-ebook/dp/B0050DIWHU) by by Reid Hoffman
 * [_The Effective Engineer_](http://www.amazon.com/The-Effective-Engineer-Engineering-Disproportionate/dp/0996128107/ref=cm_wl_huc_item) by Edmond Lau
 * [_Leading the Starbucks Way: 5 Principles for Connecting with Your Customers, Your Products and Your People_](http://www.amazon.com/Leading-Starbucks-Way-Principles-Connecting/dp/0071801251/ref=sr_1_5?ie=UTF8&qid=1460351100&sr=8-5&keywords=starbucks+books) by Joseph Michelli  
 * [_Hooked: How to Build Habit-Forming Products_](http://www.amazon.com/Hooked-How-Build-Habit-Forming-Products/dp/1591847788/ref=pd_bxgy_14_img_3?ie=UTF8&refRID=050PZS63WRRNAH4XRNVX) by Nir Eyal 
