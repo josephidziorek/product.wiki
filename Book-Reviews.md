@@ -49,9 +49,15 @@
 **Chapter 10: Life off Earth**
 * It is your choice to focus on what's important.
 * Life off Earth is in two important respects not at all unworldly: You can choose to focus on the surprises and pleasures, or the frustrations. And you can choose to appreciate the smallest scraps of experience, the everyday moments, or to value the grandest, most stirring ones.
+
 **Chapter 11: Square Astronaut, Round Hole**
+* Focused on stories
+
 **Chapter 12: Soft Landings**
+* The lesson for me was that the very last thing you do on a mission is just as important as the first thing you did - perhaps even more important, because you're tired. It's like the last mile of a marathon: the effort has to be more deliberate and you've got to push yourself, hard, to keep going right to the very end. It's temping to tell yourself, "I've only got 20 steps left," and if you start anticipating the finish line, chances are that you'll let up and then could make mistakes - ones that could be fatal in my line of work.
+
 **Chapter 13: Climbing Down the Ladder**
+* The whole process of becoming an astronaut helped me understand that what really matters is not the value someone else assigns to a task but how I personally feel while performing it.
 
 
 
