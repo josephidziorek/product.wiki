@@ -26,11 +26,29 @@
 
 
 **Chapter 5: The Last People in the World**
+* Invest in your colleagues
+* The takeaway from all of my survival training is that the key question to ask when you're part of a team, whether on Earth or in space, is, "How can I help us get where we need to go?" You don't need to be a superhero. Empathy and a sense of humor are often more important.
+* It's counterintuitive, but I think it's true: promoting your colleagues' interests help you stay competitive, even in a field where everyone is top-notch. And it's easy to do once you have understand that you have a vested interest in your co-workers' success. In a crisis, you want them to want to help you survive and succeed, too. They may be the only people in the world who can.
+
 **Chapter 6: What's the Next Thing That Could Kill Me?"**
+* Focused on stories
+
 **Chapter 7: Tranquility Base, Kazakhstan**
+* Appreciate your family as they make great sacrifices too
+
 **Chapter 8: How to Get Blasted (and Feel Good the Next Day)**
+* The life of an astronaut is one of simulating, practicing and anticipating, trying to build the necessary skills and create the correct mind-set. But ultimately, it's all pretend.
+
 **Chapter 9: Aim to Be a Zero**
+* Aim to be a zero, try to be as humble as possible
+* If you're really a plus one, people will notice - and they're even more likely to give you credit for it if you're not trying to rub their noses in your greatness.
+* The ideal entry is not to sail in and make your presence known immediately. It's to ingress without causing a ripple. The best way to contribute to a brand-new environment is not by trying to prove what a wonderful addition you are. It's by trying to have a neutral impact, to observe and learn from those who are already there, and to pitch in with grunt work wherever possible.
+* When you're the least experienced person in the room, it's not the time to show off. You don't yet know what you don't know - and regardless of your abilities, your experience and your level of authority, there will definitely be something you don't know.
+* But if you are confident in your abilities and sense of self, it's not nearly as important to you whether you're steering the ship or pulling on an oar. Your ego isn't threatened because you've been asked to clean out a closet or unpack someone else's socks. In fact, you might actually enjoy doing it if you believe that everything you're doing contributes to the mission in some way.
+
 **Chapter 10: Life off Earth**
+* It is your choice to focus on what's important.
+* Life off Earth is in two important respects not at all unworldly: You can choose to focus on the surprises and pleasures, or the frustrations. And you can choose to appreciate the smallest scraps of experience, the everyday moments, or to value the grandest, most stirring ones.
 **Chapter 11: Square Astronaut, Round Hole**
 **Chapter 12: Soft Landings**
 **Chapter 13: Climbing Down the Ladder**
