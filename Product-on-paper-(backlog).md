@@ -1,4 +1,9 @@
 Backlog:
+* [_Blue Ocean Strategy_](http://www.amazon.com/Blue-Ocean-Strategy-Expanded-Uncontested/dp/1625274491/ref=sr_1_1?s=books&ie=UTF8&qid=1459173414&sr=1-1&keywords=Blue+Ocean+Strategy) by Renée Mauborgne
+* [_Thinking, Fast and Slow_](http://www.amazon.com/Thinking-Fast-Slow-Daniel-Kahneman/dp/0374533555/ref=sr_1_1?s=books&ie=UTF8&qid=1459173551&sr=1-1&keywords=Thinking%2C+Fast+and+Slow) by by Daniel Kahneman
+* [_Wired to Care: How Companies Prosper When They Create Widespread Empathy_](http://www.amazon.com/Wired-Care-Companies-Prosper-Widespread/dp/013714234X/ref=sr_1_1?s=books&ie=UTF8&qid=1459173499&sr=1-1&keywords=Wired+to+Care) by Dev Patnaik
+* [_The design of everyday things_](http://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654/ref=sr_1_1?s=books&ie=UTF8&qid=1459173853&sr=1-1&keywords=The+design+of+everyday+things) by Don Norman 
+* [_Inspired: How To Create Products Customers Love_](http://www.amazon.com/Inspired-Create-Products-Customers-Love/dp/0981690408/ref=sr_1_1?s=books&ie=UTF8&qid=1459173812&sr=1-1&keywords=inspired+how+to+make+products+that+customers+love) by Marty Cagan
 * [_The Start-up of You_](https://www.amazon.com/Start-up-You-Future-Yourself-Transform-ebook/dp/B0050DIWHU) by by Reid Hoffman
 * [_The Effective Engineer_](http://www.amazon.com/The-Effective-Engineer-Engineering-Disproportionate/dp/0996128107/ref=cm_wl_huc_item) by Edmond Lau
 * [_Leading the Starbucks Way: 5 Principles for Connecting with Your Customers, Your Products and Your People_](http://www.amazon.com/Leading-Starbucks-Way-Principles-Connecting/dp/0071801251/ref=sr_1_5?ie=UTF8&qid=1460351100&sr=8-5&keywords=starbucks+books) by Joseph Michelli  
