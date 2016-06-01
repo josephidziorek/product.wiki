@@ -27,3 +27,5 @@
 * [Product Design: The Delft Design Approach](https://www.edx.org/course/product-design-delft-design-approach-delftx-dda691x-0?utm_source=edX+Course+Announcements+Mailing+List&utm_campaign=78546a4e64-20160517_StudentNewsletterEveryone&utm_medium=email&utm_term=0_237694b56d-78546a4e64-84695769)
 
 * [Financial Programming and Policies, Part 1: Macroeconomic Accounts & Analysis](https://www.edx.org/course/financial-programming-policies-part-1-imfx-fpp-1x-1?utm_source=edX+Course+Announcements+Mailing+List&utm_campaign=78546a4e64-20160517_StudentNewsletterEveryone&utm_medium=email&utm_term=0_237694b56d-78546a4e64-84695769)
+
+* [Introduction to Marketing](https://www.edx.org/course/introduction-marketing-ubcx-marketing1x?utm_medium=affiliate_partner&utm_source=sailthru&utm_campaign=StudentNewsletter_20160525&utm_term=First%205%25%20send%204%20and%205%20rating)
