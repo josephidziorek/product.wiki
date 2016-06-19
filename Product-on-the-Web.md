@@ -16,6 +16,9 @@ Interviewing:
 Customer Development: 
 * [What is customer development?](http://www.startuplessonslearned.com/2008/11/what-is-customer-development.html)
 
+Frameworks:
+* [The Purpose Alignment Model](http://blog.xebia.com/the-purpose-alignment-model/)
+
 Product Management:
  - [9 Useful Apps for Product Managers](https://medium.com/product-hunt/9-useful-apps-for-product-managers-86e8200e39c3#.cudbsidh7)
  - [Landing your dream job in Product Management](http://blog.tolpagorni.com/landing-your-dream-job-in-product-management?utm_medium=social&utm_source=linkedin)
