@@ -10,6 +10,9 @@ Career:
 * [Mastering the Product Management Interview](https://www.linkedin.com/pulse/mastering-product-management-interview-gabriel-steinhardt)
 * [Stephen Covey‘s Time Management Matrix Explained](http://www.planetofsuccess.com/blog/2015/stephen-coveys-time-management-matrix-explained/)
 
+Growth Hacking:
+* [Growth Studies](https://growthhackers.com/growth-studies)
+
 Interviewing:
 * [Rackspace Interview Process](https://journal.paul.querna.org/articles/2014/04/27/rackspce-interview-process/)
 
@@ -65,6 +68,7 @@ Pricing:
 
 Communication:
 - [Why Trickle-Down Communication Is Bad Practice](https://www.linkedin.com/pulse/why-trickle-down-distribution-bad-practice-jim-schibler)
+- [The Three Ways to Introduce Two People Over Email](http://www.thestartupofyou.com/the-three-ways-to-introduce-two-people-over-email/)
 
 Talks:
 - [Purpose](https://www.youtube.com/watch?v=fh89ZhfVHOU) by Shishir Mehrotra
