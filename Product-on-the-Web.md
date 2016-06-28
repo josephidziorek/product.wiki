@@ -34,6 +34,7 @@ Product Management:
  - [The invisible path to becoming a product manager](https://blog.howdy.ai/the-invisible-path-to-becoming-a-product-manager-326f323683f5#.tx5uxt8jp)
 - [How to Build a Brilliant Visual Product Roadmap](http://pragmaticmarketing.com/resources/how-to-build-a-brilliant-visual-product-roadmap?sthash.geXHk0DT.mjjo)
 - [My Role Models for Successful Product Managers](https://medium.com/a-data-driven-guy/my-role-models-for-successful-product-managers-36bddd23cf66#.yyxlt0nei)
+- [3 Types of Product Managers: Builders, Tuners, Innovators](https://medium.com/@sachinrekhi/3-types-of-product-managers-builders-tuners-innovators-d2527efe1987#.a0t72ree2)
 
 Customer Feedback:
 - [Crayola Colored Bubble Launcher](http://www.amazon.com/Crayola-03-7300-Colored-Bubble-Launcher/dp/B004B5G0TU)
