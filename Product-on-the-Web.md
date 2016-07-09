@@ -95,6 +95,7 @@ Storyboarding:
 
 UX: 
 - [UX vs UI vs IA vs IxD : 4 Confusing Digital Design Terms Defined](https://medium.com/@Mockplus/ux-vs-ui-vs-ia-vs-ixd-4-confusing-digital-design-terms-defined-ebd679f53f2#.hviqwatub)
+- [Great Apps Timeline](http://greatappstimeline.xyz/)
 
 Infographics:
  - [The Product Manager’s Manifesto — Infographic](https://medium.com/medha-ghatikesh/the-product-manager-s-manifesto-infographic-633527b2567e#.nzj222uha) 
