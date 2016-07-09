@@ -4,6 +4,9 @@ Must watch:
 - [Apple 1984 Super Bowl Commercial Introducing Macintosh Computer](https://www.youtube.com/watch?v=2zfqw8nhUwA)
 - [Announcement of the iPhone](https://www.youtube.com/watch?v=wGoM_wVrwng)
 - [Jeff Bezos, CEO Amazon | Code Conference 2016](https://www.youtube.com/watch?v=guVxubbQQKE)
+  - Amazon brick-and-mortar bookstores reinvented the customer experience by providing a better browsing and discovery experience with all books facing cover out and by providing a small selection of books that have achieved nearly 5-stars on Amazon.com. Check out the store in Seattle, its hard not to buy a book or two!
+  - Investments in space are likened to the infrastructure that Amazon.com built on to become a billion dollar business (i.e., credit cards, package delivery, Internet infra, etc.). Bezos's goal is to dramatically reduce the cost of entrepreneur's access to space.
+  - Product roadmap questions should generally not be answered in interviews :)
 
 
 Career:
