@@ -65,6 +65,7 @@ Marketing:
  - Brand is a lagging indicator of culture
  - Companies are becoming more transparent whether they like it or not; lag time between brand and culture is less and less, troublesome for companies where brand they are trying to portray is different than their internal culture
 - [Marketing is Too Important to be Left to the Marketing Department](http://kellblog.com/2016/03/28/marketing-is-too-important-to-be-left-to-the-marketing-department/)
+- [18 Marketing Performance Metrics that Matter](http://www.themarketingscore.com/blog/bid/220074/18-Marketing-Performance-Metrics-that-Matter)
 
 Product Descriptions:
 - [17 Product Detail Page Best Practices](https://thegood.com/insights/product-detail-page/)
