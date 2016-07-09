@@ -7,7 +7,7 @@ Must watch:
   - Amazon brick-and-mortar bookstores reinvented the customer experience by providing a better browsing and discovery experience with all books facing cover out and by providing a small selection of books that have achieved nearly 5-stars on Amazon.com. Check out the store in Seattle, its hard not to buy a book or two!
   - Investments in space are likened to the infrastructure that Amazon.com built on to become a billion dollar business (i.e., credit cards, package delivery, Internet infra, etc.). Bezos's goal is to dramatically reduce the cost of entrepreneur's access to space.
   - Product roadmap questions should generally not be answered in interviews :)
-
+[47 Product Management Videos That Are Worth Your Time](https://userbrain.net/blog/product-management-videos-that-are-worth-your-time)
 
 Career:
 * [Landing your dream job in Product Management](http://blog.tolpagorni.com/landing-your-dream-job-in-product-management?utm_medium=social&utm_source=linkedin)
