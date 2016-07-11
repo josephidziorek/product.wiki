@@ -21,7 +21,12 @@
    * how does the customer find out about you? They come to your site, then sign-up, and after they finish using, what's the next experience?
 
 * [Lecture 5 - Competition is for Losers (Peter Thiel)](https://www.youtube.com/watch?v=5_0dVHMpJlo)
-  *
+  1. Capturing Value: Either a company is a monopoly or are in a situation of perfect competition
+  2. lies people tell: if you are in a monopoly you say in you are in perfect competition and vice versa. An example is Google. Google says it is an advertising company (3.5% of the global advertising market), even though it has a monopoly on the Search traffic (66%) (or could say that they are a technology company competing in much larger market)
+  3. How to build a monopoly: 
+  4: last mover advantage:
+  5: history of innovation:
+  6: psychology of competition:
 
 * [CS183C: Technology-enabled Blitzscaling — Stanford University, Fall 2015](https://www.youtube.com/watch?v=s3RrVmv5WwA&list=PLnsTB8Q5VgnVzh1S-VMCXiuwJglk5AV--)
 
