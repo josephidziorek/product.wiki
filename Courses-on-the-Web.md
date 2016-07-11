@@ -42,6 +42,24 @@
     * Don't always through the tiny door that everyone is trying to rush through, perhaps go around the corner and go through the vast gate that no one's taking
 
 * [Lecture 6 - Growth (Alex Schultz)](https://www.youtube.com/watch?v=n_yHZ_vKjno)
+  * Retention greatest factor for growth, comes with great market-product fit
+  * Start-ups should not have growth teams, everyone on the team is the growth team
+  * Facebook KPI: monthly active users; Whatsapp KPI: send numbers; Airbnb: nights booked
+  * Wow moment for social networking: when you see your friends
+  * Think about when you think about growth: 1) what is the north star of your company (driving the product/actions towards that metric), 2) know the magic moment that the user will deliver on the north star 3) think about the marginal user, not yourself
+  * Tactics: breaking down barriers (FB: to high school, internationalization, etc.)
+  * Virility: 1) payload (how many people you can hit) 2) Frequency (how many times can you hit them) 3) Conversion rate
+  * Hotmail: Added link at the bottom of the email "Email sent from Hotmail, get your hotmail here"
+    * Payload (small as it was only one email at a time)
+    * Frequency (high - every time you send an email to a person)
+    * CR (people did not what to be tied to their ISP)
+  * FB: grew by word of month; no way engage people from FB outside of FB
+  * More tactics: Virality, SEO, ESPN, SEM, Affiliates/referral programs
+  * Email is dead for people under 25
+  * Email, SMS, push rate: open rate, click rate
+  * "A good plan violently executed now is better than a perfect plan executed next week."
+  * FB won because they wanted it more, executed fast.
+
 
 
 * [CS183C: Technology-enabled Blitzscaling — Stanford University, Fall 2015](https://www.youtube.com/watch?v=s3RrVmv5WwA&list=PLnsTB8Q5VgnVzh1S-VMCXiuwJglk5AV--)
