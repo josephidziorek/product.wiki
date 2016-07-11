@@ -40,6 +40,10 @@
     * We seek out competition as a form of validation, we go for things that lots of other people are going for
     * Henry Kissinger: "Academic politics are so vicious precisely because the stakes are so small"
     * Don't always through the tiny door that everyone is trying to rush through, perhaps go around the corner and go through the vast gate that no one's taking
+
+* [Lecture 6 - Growth (Alex Schultz)](https://www.youtube.com/watch?v=n_yHZ_vKjno)
+
+
 * [CS183C: Technology-enabled Blitzscaling — Stanford University, Fall 2015](https://www.youtube.com/watch?v=s3RrVmv5WwA&list=PLnsTB8Q5VgnVzh1S-VMCXiuwJglk5AV--)
 
 * [Agile Development Using Ruby on Rails - Basics](https://www.edx.org/course/agile-development-using-ruby-rails-uc-berkeleyx-cs169-1x?utm_source=edX+Course+Announcements+Mailing+List&utm_campaign=78546a4e64-20160517_StudentNewsletterEveryone&utm_medium=email&utm_term=0_237694b56d-78546a4e64-84695769)
