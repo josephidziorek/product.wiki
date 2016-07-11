@@ -57,7 +57,7 @@
   * More tactics: Virality, SEO, ESPN, SEM, Affiliates/referral programs
   * Email is dead for people under 25
   * Email, SMS, push rate: open rate, click rate
-  * "A good plan violently executed now is better than a perfect plan executed next week."
+  * "A good plan violently executed now is better than a perfect plan executed next week." - George S. Patton
   * FB won because they wanted it more, executed fast.
 
 
