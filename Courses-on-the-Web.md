@@ -28,15 +28,15 @@
     * Initial market for Facebook was 10,000 students at Harvard (0 to 60% market share in 10-days)
     * Don't want to be the 4th online pet industry, 10th solar film company or 100th restaurant in Palo Alto
     * Go after markets that are so small that most don't think it makes sense
-  4: last mover advantage:
+  4. last mover advantage:
     * The next Bill Gates won't invent an OS, the next Larry Page won't invent a search engine, etc.
     * Have an advantage that is 10x better than the next best thing: Amazon had 10x books than other competitors, Paypal could process payments 10x faster than checks; can you explain why your break through will be the last for a long time or how you can keep innovating so that others cannot keep-up?
     * iPhone was almost an infinite improvement over the next best thing
     * Focus in Silicon Valley is growth because it is tangible and in-the-now, but it lacks to account for durability, which is critical for the company to realize its value
-  5: history of innovation:
+  5. history of innovation:
     * Einstein was the smartest person of his generation and was not a billionaire (same with Wright brothers)
     * Great, scientists rarely make money
-  6: psychology of competition:
+  6. psychology of competition:
     * We seek out competition as a form of validation, we go for things that lots of other people are going for
     * Henry Kissinger: "Academic politics are so vicious precisely because the stakes are so small"
     * Don't always through the tiny door that everyone is trying to rush through, perhaps go around the corner and go through the vast gate that no one's taking
