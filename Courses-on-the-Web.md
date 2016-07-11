@@ -23,11 +23,23 @@
 * [Lecture 5 - Competition is for Losers (Peter Thiel)](https://www.youtube.com/watch?v=5_0dVHMpJlo)
   1. Capturing Value: Either a company is a monopoly or are in a situation of perfect competition
   2. lies people tell: if you are in a monopoly you say in you are in perfect competition and vice versa. An example is Google. Google says it is an advertising company (3.5% of the global advertising market), even though it has a monopoly on the Search traffic (66%) (or could say that they are a technology company competing in much larger market)
-  3. How to build a monopoly: 
+  3. How to build a monopoly: start small and monopolize (start with a small market, take it over, and learn how to expand), do not go after a large market on day one as there will be too much competition
+    * Amazon started with just books, online, thing that you could that you could not before (moved into different markets)
+    * Initial market for Facebook was 10,000 students at Harvard (0 to 60% market share in 10-days)
+    * Don't want to be the 4th online pet industry, 10th solar film company or 100th restaurant in Palo Alto
+    * Go after markets that are so small that most don't think it makes sense
   4: last mover advantage:
+    * The next Bill Gates won't invent an OS, the next Larry Page won't invent a search engine, etc.
+    * Have an advantage that is 10x better than the next best thing: Amazon had 10x books than other competitors, Paypal could process payments 10x faster than checks; can you explain why your break through will be the last for a long time or how you can keep innovating so that others cannot keep-up?
+    * iPhone was almost an infinite improvement over the next best thing
+    * Focus in Silicon Valley is growth because it is tangible and in-the-now, but it lacks to account for durability, which is critical for the company to realize its value
   5: history of innovation:
+    * Einstein was the smartest person of his generation and was not a billionaire (same with Wright brothers)
+    * Great, scientists rarely make money
   6: psychology of competition:
-
+    * We seek out competition as a form of validation, we go for things that lots of other people are going for
+    * Henry Kissinger: "Academic politics are so vicious precisely because the stakes are so small"
+    * Don't always through the tiny door that everyone is trying to rush through, perhaps go around the corner and go through the vast gate that no one's taking
 * [CS183C: Technology-enabled Blitzscaling — Stanford University, Fall 2015](https://www.youtube.com/watch?v=s3RrVmv5WwA&list=PLnsTB8Q5VgnVzh1S-VMCXiuwJglk5AV--)
 
 * [Agile Development Using Ruby on Rails - Basics](https://www.edx.org/course/agile-development-using-ruby-rails-uc-berkeleyx-cs169-1x?utm_source=edX+Course+Announcements+Mailing+List&utm_campaign=78546a4e64-20160517_StudentNewsletterEveryone&utm_medium=email&utm_term=0_237694b56d-78546a4e64-84695769)
