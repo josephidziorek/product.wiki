@@ -60,7 +60,9 @@
   * "A good plan violently executed now is better than a perfect plan executed next week." - George S. Patton
   * FB won because they wanted it more, executed fast.
 
-
+* [Lecture 7 - How to Build Products Users Love (Kevin Hale)](https://www.youtube.com/watch?v=n_yHZ_vKjno)
+ * Founder of Wufoo
+ * Great examples of sign-up experiences and unique characteristics of websites that engage customers
 
 * [CS183C: Technology-enabled Blitzscaling — Stanford University, Fall 2015](https://www.youtube.com/watch?v=s3RrVmv5WwA&list=PLnsTB8Q5VgnVzh1S-VMCXiuwJglk5AV--)
 
