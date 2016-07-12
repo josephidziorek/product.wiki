@@ -63,6 +63,10 @@
 * [Lecture 7 - How to Build Products Users Love (Kevin Hale)](https://www.youtube.com/watch?v=n_yHZ_vKjno)
  * Founder of Wufoo
  * Great examples of sign-up experiences and unique characteristics of websites that engage customers
+ * Growth if as a function of conversion and churn
+ * Used to send hand-written thank you cards to their customers every Friday
+ * Market Dominance: Best price, best produce, best overall solution (everyone can do this, requires humility and manners)
+ * During interviews, had candidates write a break-up letter to gauge their overall ability to handle customer support
 
 * [CS183C: Technology-enabled Blitzscaling — Stanford University, Fall 2015](https://www.youtube.com/watch?v=s3RrVmv5WwA&list=PLnsTB8Q5VgnVzh1S-VMCXiuwJglk5AV--)
 
