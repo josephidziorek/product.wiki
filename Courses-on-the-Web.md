@@ -68,6 +68,20 @@
  * Market Dominance: Best price, best produce, best overall solution (everyone can do this, requires humility and manners)
  * During interviews, had candidates write a break-up letter to gauge their overall ability to handle customer support
 
+* [Lecture 8 - How to Get Started, Doing Things that Don't Scale, Press](https://www.youtube.com/watch?v=oQOC-qy-GDY&list=PL5q_lef6zVkaTY_cT1k7qFNF2TidHCe-1&index=8)
+ * Experiment: created a website for food delivery with a few pdf menus and fielded calls for food delivery; just launched, no fancy backend, etc.
+ * Used Square, Google Docs, Apple find my friends to see where drivers were
+ * Doing things that don't scale enables you to become an expert about your company: customer support, driving, fielding orders
+ * DoorDash Summary: 1) Test your hypothesis 2) Launch fast 3) Do things that don't scale
+ * TeeSpring: E-commerce Platform
+  * Don't give you product away for free
+  * Champion: user who talks about and advocates your product
+  * Ways to talk to customers: 1) run customer service 2) proactively reach out to current and churned customers 3) social media/comments
+  * Only worry about the next order of magnitude: if you have 10 customers, think about 100 (don't start thinking about 1M)
+  * Do things that don't scale as long as you possibly can
+ * Press (Justin Kan)
+  * who is your target audience: investors, customers, industry
+  * 
 * [CS183C: Technology-enabled Blitzscaling — Stanford University, Fall 2015](https://www.youtube.com/watch?v=s3RrVmv5WwA&list=PLnsTB8Q5VgnVzh1S-VMCXiuwJglk5AV--)
 
 * [Agile Development Using Ruby on Rails - Basics](https://www.edx.org/course/agile-development-using-ruby-rails-uc-berkeleyx-cs169-1x?utm_source=edX+Course+Announcements+Mailing+List&utm_campaign=78546a4e64-20160517_StudentNewsletterEveryone&utm_medium=email&utm_term=0_237694b56d-78546a4e64-84695769)
