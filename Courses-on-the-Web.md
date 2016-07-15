@@ -81,7 +81,21 @@
   * Do things that don't scale as long as you possibly can
  * Press (Justin Kan)
   * who is your target audience: investors, customers, industry
-  * 
+
+[Lecture 9 - How to Raise Money (Marc Andreessen, Ron Conway, Parker Conrad)](https://www.youtube.com/watch?v=uFX95HahaUs)
+ * Is this person a leader, is this person obsessed by the product? Communication skills?
+ * Q: What inspired you to invest this product? I hope its a personal problem that lead to the product
+ * VC: Game of outliers (extreme exceptions) 4000 venture companies apply for funding each year, 200 companies get funded a year from top VCs, 15 will get to $100M revenue and generate 97% of all returns for that year
+ * Invest in strength not weakness: really good founder, really good idea, really good product, really good initial customers
+ * Be able to describe product in 1-minute
+ * Be decisive: hiring, firing, product decisions
+ * Onion Theory of Risk: founding team risk? product risk? technical risk? launch risk? market acceptance risk? revenue risk? cost of sale risk? viral growth risk? (raising money is to pull-away different risks)
+ * Seed stage (Angel): $1M to $2M, SVC angels invest in 1/30 and about 1 a week, only take leads from their network
+ * Venture stage (series): At series A investment: only if they had a seed stage,  
+
+
+
+
 
 * [CS183C: Technology-enabled Blitzscaling — Stanford University, Fall 2015](https://www.youtube.com/watch?v=s3RrVmv5WwA&list=PLnsTB8Q5VgnVzh1S-VMCXiuwJglk5AV--)
 
