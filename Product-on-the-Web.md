@@ -90,6 +90,9 @@ Books lists:
 - [Bill Gates Best Books 2015](https://www.gatesnotes.com/About-Bill-Gates/Best-Books-2015)
 - [12 books recommended by Jeff Bezos] (https://medium.com/@Autotelic/the-12-books-jeff-bezos-wants-you-to-read-8bd6b22fc2e0#.7mov8tjmd)
 
+KPIs:
+- [5 incredibly useful tips for SaaS companies to reduce customer acquisition cost](https://blog.automizy.com/2016/06/5-tips-reduce-customer-acquisition-cost/?utm_content=buffer86894&utm_medium=social&utm_source=facebook.com&utm_campaign=buffer)
+
 Storyboarding:
 - [8 Steps Great Storyboarding](http://www.slideshare.net/interviewcoach/8-steps-great-storyboarding-by-jake-knapp-google-ventures)
 
