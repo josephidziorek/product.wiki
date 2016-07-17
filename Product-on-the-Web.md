@@ -26,6 +26,7 @@ Customer Development:
 
 Frameworks:
 * [The Purpose Alignment Model](http://blog.xebia.com/the-purpose-alignment-model/)
+* [What to do with product features you have built?](https://www.linkedin.com/pulse/what-do-product-features-you-have-built-arjun-sarin)
 
 Product Management:
  - [9 Useful Apps for Product Managers](https://medium.com/product-hunt/9-useful-apps-for-product-managers-86e8200e39c3#.cudbsidh7)
