@@ -93,7 +93,10 @@
  * Seed stage (Angel): $1M to $2M, SVC angels invest in 1/30 and about 1 a week, only take leads from their network
  * Venture stage (series): At series A investment: only if they had a seed stage,  
 
-
+[Lecture 10 - Culture (Brian Chesky, Alfred Lin)](https://www.youtube.com/watch?v=RfWgVWGEuGE)
+ * What is culture?
+ * Missionaries (Airbnb) versus mercenaries (internet clones)
+ * Utilities get sold at commodity prices
 
 
 
