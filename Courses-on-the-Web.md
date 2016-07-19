@@ -98,6 +98,8 @@
  * Missionaries (Airbnb) versus mercenaries (internet clones)
  * Utilities get sold at commodity prices
 
+[Lecture 11 - Hiring and Culture, Part 2 (Patrick and John Collison, Ben Silbermann)](https://www.youtube.com/watch?v=H8Dl8rZ6qwE)
+ * The first 10 people are very important hiring decisions
 
 
 * [CS183C: Technology-enabled Blitzscaling — Stanford University, Fall 2015](https://www.youtube.com/watch?v=s3RrVmv5WwA&list=PLnsTB8Q5VgnVzh1S-VMCXiuwJglk5AV--)
